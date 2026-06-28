@@ -118,3 +118,5 @@ For questions or issues, please open an issue on the repository.
 # Weather
 # Weather git init git add README.md git commit -m first commit git branch -M main git remote add origin https://github.com/tanishka-jadhav/Weather.git git push -u origin main
 # Weather
+
+https://docs.google.com/document/d/1CLU5AC0ggTECQ5OKNE2CsnhBolpfz9oDKaOQLGds-04/edit?tab=t.0
