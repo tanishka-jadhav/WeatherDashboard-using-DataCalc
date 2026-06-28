@@ -116,3 +116,5 @@ For questions or issues, please open an issue on the repository.
 # WeatherDashboard-using-DataCalc
 # Weather
 # Weather
+# Weather git init git add README.md git commit -m first commit git branch -M main git remote add origin https://github.com/tanishka-jadhav/Weather.git git push -u origin main
+# Weather
