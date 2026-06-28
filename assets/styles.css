@@ -1,0 +1,141 @@
+:root {
+    --panel-bg: #ffffff;
+    --page-bg: #f5f7fb;
+    --ink: #111827;
+    --muted: #667085;
+    --line: #e5e7eb;
+    --blue: #2563eb;
+    --teal: #0f766e;
+    --amber: #b45309;
+}
+
+.stApp {
+    background: var(--page-bg);
+}
+
+section[data-testid="stSidebar"] {
+    background: #ffffff;
+    border-right: 1px solid var(--line);
+}
+
+.block-container {
+    padding-top: 1.4rem;
+    padding-bottom: 2.5rem;
+}
+
+.app-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: stretch;
+    padding: 26px;
+    margin-bottom: 22px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background:
+        linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(15, 118, 110, 0.08)),
+        #ffffff;
+}
+
+.app-hero h1 {
+    margin: 4px 0 8px;
+    color: var(--ink);
+    font-size: 2.15rem;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.eyebrow {
+    margin: 0;
+    color: var(--blue);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.hero-copy {
+    max-width: 760px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.hero-status {
+    min-width: 210px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.78);
+}
+
+.hero-status span,
+.metric-label,
+.metric-helper {
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.hero-status strong {
+    display: block;
+    margin-top: 8px;
+    color: var(--ink);
+    font-size: 1rem;
+}
+
+.metric-card {
+    min-height: 112px;
+    padding: 16px;
+    margin-bottom: 14px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel-bg);
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.metric-value {
+    margin-top: 8px;
+    color: var(--ink);
+    font-size: 1.55rem;
+    font-weight: 760;
+    line-height: 1.2;
+}
+
+.metric-helper {
+    min-height: 18px;
+    margin-top: 8px;
+}
+
+h2, h3, h4 {
+    color: var(--ink);
+    letter-spacing: 0;
+}
+
+div[data-testid="stMetric"] {
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel-bg);
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-weight: 650;
+}
+
+@media (max-width: 760px) {
+    .app-hero {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .app-hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-status {
+        min-width: unset;
+    }
+}
